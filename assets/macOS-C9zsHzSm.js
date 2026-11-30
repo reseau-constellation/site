@@ -1,0 +1,1 @@
+var e=`/assets/macOS-vfV2PVhJ.png`;export{e as default};

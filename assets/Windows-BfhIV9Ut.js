@@ -1,0 +1,1 @@
+var e=`/assets/Windows-CBPlisKK.png`;export{e as default};

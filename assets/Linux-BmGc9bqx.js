@@ -1,0 +1,1 @@
+var e=`/assets/Linux-aWGuhIje.png`;export{e as default};
