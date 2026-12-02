@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@lassi-js/kilimukku-vue':
-        specifier: ^2.0.0
-        version: 2.0.0(patch_hash=2c2a3228a21b3ace98137bb1f6305c99e42758df03c4784f85204563dc131c25)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)(vue@3.5.46(typescript@5.9.3))
+        specifier: ^3.0.0
+        version: 3.0.0(patch_hash=2c2a3228a21b3ace98137bb1f6305c99e42758df03c4784f85204563dc131c25)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(vue@3.5.46(typescript@5.9.3))
       '@mdi/font':
         specifier: 7.4.47
         version: 7.4.47
@@ -286,27 +286,32 @@ packages:
   '@chainsafe/libp2p-gossipsub@14.1.1':
     resolution: {integrity: sha512-EUs2C+xHXXbw0pQQF2AN/ih4qB6BBWOGkDhvHz1VN52o2m/827IBEMT8RHdXMNZciQc90to1L57BKmhXkvztDw==}
     engines: {npm: '>=8.7.0'}
+    deprecated: Replaced by @libp2p/gossipsub
 
   '@chainsafe/libp2p-noise@16.1.5':
     resolution: {integrity: sha512-yac0bknwfuYdXXOAFGVL4fYR0de0p1Uk7W0gIkuxlj8JSqhkHr+kEt3958PfnfmX880QJAIogsh/ZupFjg0uJA==}
+    deprecated: Replaced by @libp2p/noise
 
   '@chainsafe/libp2p-noise@17.0.0':
     resolution: {integrity: sha512-vwrmY2Y+L1xYhIDiEpl61KHxwrLCZoXzTpwhyk34u+3+6zCAZPL3GxH3i2cs+u5IYNoyLptORdH17RKFXy7upA==}
+    deprecated: Replaced by @libp2p/noise
 
   '@chainsafe/libp2p-yamux@7.0.4':
     resolution: {integrity: sha512-Qw+EB9ew/9hRCq9V702gkm5xXThFHQ3Bdvh01M+enI1RScriSDWFGod02dwNHUxsYRc743i49sLlHp0edC7hSQ==}
+    deprecated: Replaced by @libp2p/yamux
 
   '@chainsafe/libp2p-yamux@8.0.1':
     resolution: {integrity: sha512-pJsqmUg1cZRJZn/luAtQaq0uLcVfExo51Rg7iRtAEceNYtsKUi/exfegnvTBzTnF1CGmTzVEV3MCLsRhqiNyoA==}
+    deprecated: Replaced by @libp2p/yamux
 
   '@chainsafe/netmask@2.0.0':
     resolution: {integrity: sha512-I3Z+6SWUoaljh3TBzCnCxjlUyN8tA+NAk5L6m9IxvCf1BENQTePzPMis97CoN/iMW1St3WN+AWCCRp+TTBRiDg==}
 
-  '@chriscdn/promise-semaphore@2.0.12':
-    resolution: {integrity: sha512-hgbaEg1n+q2ZKKBCrzjRK56pB+IDkj4tFHywz5aVq4sX+2nvyxmD/MuPO8ULe+xOpoCkS3djTliWnXUyGOi3Yg==}
-
   '@chriscdn/promise-semaphore@3.1.3':
     resolution: {integrity: sha512-EAmwIbH1L2CNsJWloXBG4Kv89H7IUsjYFQnGnmus3OX70LcD5Uu5A7sohPx3O0Ks9UQWEgcr5n2IfxBSuYvOeg==}
+
+  '@chriscdn/promise-semaphore@4.0.1':
+    resolution: {integrity: sha512-QSVngs1DChAGX2/qtIREPvhSo1kltI/PWgEGBg+7Rw9S8iemVqW6okaStKsBDwOdVmRxp2UfsVWfePi5M8yARg==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -325,12 +330,12 @@ packages:
   '@constl/multi-db@0.1.0':
     resolution: {integrity: sha512-zCa6IlS4aam8feMhakWgQss6oCt3aggGPeCtsln7K7ID40YcqADPyNzFXJQ5rTEUSi/H+mLxE3OGT5FsqzURPg==}
 
-  '@constl/utils-ipa@1.0.5':
-    resolution: {integrity: sha512-br5uNxDQsFeVVe6WO2uE3cAF/WczOiJxXgE4yj7PlBEQ3NZp2qZqLyT3L3RofnSy4erm69GrUUjdOdUV1w4SUA==}
-    engines: {node: '>=20'}
-
   '@constl/utils-ipa@2.0.10':
     resolution: {integrity: sha512-ypThNw7fa47lu5HSRkEL12nqKz1CjCFeY9ticpOaEBMbqXvpTVNw9044+fvgIaI/KsXWrDf8RQZvTwOU1zz5yw==}
+    engines: {node: '>=20'}
+
+  '@constl/utils-ipa@3.2.0':
+    resolution: {integrity: sha512-vpu5x6pNtDMg5D9GxdpqxFruMUofljxtcLVBi2nakMQIlqqJsdP6ttUpO4LfjFq/mbj8x6+sepCIA3r45IgEvQ==}
     engines: {node: '>=20'}
 
   '@dnsquery/dns-packet@6.1.1':
@@ -446,6 +451,9 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
+  '@isaacs/nonrecursive-glob-match@1.1.0':
+    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+
   '@isaacs/ttlcache@1.4.1':
     resolution: {integrity: sha512-RQgQ4uQ+pLbqXfOmieB91ejmLwvSgv9nLx6sT6sD83s7umBypgg+OIBOBbEUiJXrfpnp9j0mRhYYdzp9uqq3lA==}
     engines: {node: '>=12'}
@@ -477,21 +485,19 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@lassi-js/kili@0.3.16':
-    resolution: {integrity: sha512-4+kx4sltrxod7pUqbbIyuk+wh2iFD+vAv+Mv4iu7NRHQLF1hLpRgkJ/MjH2oK8wT2WTO0uvYYfaXL3Mcb9r7GA==}
-    peerDependencies:
-      '@constl/ipa': ^1.0.14
-
   '@lassi-js/kili@0.4.5':
     resolution: {integrity: sha512-wCAaHHhqTCBXI1L3aaDYl1s4tIm9nmR2A+8NhMSlr+0zk4dSaEvqH0OjK1tm64vLAB3W9uIMIOoK+WYBXKXAYg==}
 
-  '@lassi-js/kilimukku-vue@2.0.0':
-    resolution: {integrity: sha512-PIWa2/smkCnISHTNgp7M3DKsU6V6hH0eZNqyN2Mkg1UMxz34YPDtDestOUg98LWb5ktEYcvp6K4HmfZ9xlhIkw==}
+  '@lassi-js/kili@1.0.1':
+    resolution: {integrity: sha512-9BL1s3RD+9Q0QYhYhy9J90BxteyOSLJOaxwhTxJlJUPLiaAN5WirEHcofwv85MLn1tlAQvIl+fahzpx87Vn3qw==}
+
+  '@lassi-js/kilimukku-vue@3.0.0':
+    resolution: {integrity: sha512-8QiMtt0rmF1+WtZ3pFuAOshEkeddRgaXJzNcFM/PKykpC7rgeRl4TXyN4ltD6Dx3rpWTpShiXn8aINdrrUaDGA==}
     peerDependencies:
       vue: ^3.4.19
 
-  '@lassi-js/kilimukku@1.1.9':
-    resolution: {integrity: sha512-droNCf3M0uGDdzPQvCwy+9HxD1b/S1a6c1xOh9vOWaAKA6DGfIRe0e5iAdHsc9SO2VJ+DQauZZaQn/ycMfHzEw==}
+  '@lassi-js/kilimukku@2.0.0':
+    resolution: {integrity: sha512-oQy+eLzBY1jvcncTmVMZkL7gRHma7KEmFdze7Ua42cfXRKaP/GVoGj84xlZFAUDqKXEVu3X5qZKUtNt5GQJKnA==}
 
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
@@ -1557,11 +1563,11 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browser-fs-access@0.35.0:
-    resolution: {integrity: sha512-sLoadumpRfsjprP8XzVjpQc0jK8yqHBx0PtUTGYj2fftT+P/t+uyDAQdMgGAPKD011in/O+YYGh7fIs0oG/viw==}
-
   browser-fs-access@0.37.0:
     resolution: {integrity: sha512-MKpvZrKtv6pBJ2ACd+VwfS9XauBKTMVZg2UBibypuK1gfiXM7euZjbdKmvRsyxeQRhfzNVQrzCSVGXs19/LP8Q==}
+
+  browser-fs-access@0.38.0:
+    resolution: {integrity: sha512-JveqW2w6pEZqFEEfMgCszXzYpE89dG+nPsmOdcs741mFFAROeL+iqjGEpR07RI+s0YY0EFr+4KnOoACprJTpOw==}
 
   browser-level@1.0.1:
     resolution: {integrity: sha512-XECYKJ+Dbzw0lbydyQuJzwNXtOpbMSq737qxJN11sIRTErOMShvDpbzTlgju7orJKvx4epULolZAuJGLzCmWRQ==}
@@ -1905,6 +1911,14 @@ packages:
       '@lassi-js/kili':
         optional: true
 
+  ennikkai@3.0.0:
+    resolution: {integrity: sha512-A53tRhs2NhyIlc6RpkTTgUcgkehoFgKstowW9is0YKdKO22qoJKw2Shb0D/L4ST9xAfbZmBfYiVpfo3xQWwERA==}
+    peerDependencies:
+      '@lassi-js/kili': ^0.4.1
+    peerDependenciesMeta:
+      '@lassi-js/kili':
+        optional: true
+
   entities@7.0.1:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
     engines: {node: '>=0.12'}
@@ -2170,6 +2184,10 @@ packages:
 
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
+    engines: {node: 18 || 20 || >=22}
+
+  glob@14.0.7:
+    resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
     engines: {node: 18 || 20 || >=22}
 
   gopd@1.2.0:
@@ -2906,6 +2924,10 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
+
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
 
@@ -2964,9 +2986,6 @@ packages:
   multiformats@12.1.3:
     resolution: {integrity: sha512-eajQ/ZH7qXZQR2AgtfpmSMizQzmyYVmCql7pdhldPuYQi4atACekbJaQplk6dWyIi10jCaFnd6pqvcEFXjbaJw==}
     engines: {node: '>=16.0.0', npm: '>=7.0.0'}
-
-  multiformats@13.3.2:
-    resolution: {integrity: sha512-qbB0CQDt3QKfiAzZ5ZYjLFOs+zW43vA4uyM8g27PeEuXZybUOFyjrVdP93HPBHMoglibwfkdVwbzfUq8qGcH6g==}
 
   multiformats@13.3.6:
     resolution: {integrity: sha512-yakbt9cPYj8d3vi/8o/XWm61MrOILo7fsTL0qxNx6zS0Nso6K5JqqS2WV7vK/KSuDBvrW3KfCwAdAgarAgOmww==}
@@ -3047,10 +3066,11 @@ packages:
     resolution: {integrity: sha512-OmO8+GM1JUZqXET720VrJCwkjUCXmCMQm0Z3UDDRbfNLHS4NEAvY60j5jiFv0tkKw2PNNlqOLhahVmwJIOLDIQ==}
     engines: {node: '>=18'}
 
-  nuchabal@3.2.7:
-    resolution: {integrity: sha512-1q3m0mYiLi6ueiNkJOiIly1alZqIz2Y7sdNgOov71H0BP62dBQr6vXVrpGzn4aPuotMQu5DICGXhkfEE0GUhGw==}
+  nuchabal@4.0.0:
+    resolution: {integrity: sha512-en/AD9jdnMpSr245blMYDC6H8EVM0kSsB366h5yJxk4BqX0FXiivRtc7+reUCrU6wNrG3Emw4jMH9Du7s9VpLQ==}
     peerDependencies:
       '@constl/ipa': ^1.0.12
+      '@lassi-js/kili': ^0.4.5
 
   nullthrows@1.1.1:
     resolution: {integrity: sha512-2vPPEi+Z7WqML2jZYddDIfy5Dqb0r2fze2zTxNNknZaFpVHU3mFB3R+DWeJWGVx0ecvttSGlJTI+WG+8Z4cDWw==}
@@ -3176,6 +3196,10 @@ packages:
 
   path-scurry@2.0.2:
     resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
+    engines: {node: 18 || 20 || >=22}
+
+  path-scurry@3.0.3:
+    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
     engines: {node: 18 || 20 || >=22}
 
   pathe@1.1.2:
@@ -3388,6 +3412,11 @@ packages:
 
   rimraf@6.1.3:
     resolution: {integrity: sha512-LKg+Cr2ZF61fkcaK1UdkH2yEBBKnYjTyWzTJT6KNPcSPaiT7HSdhtMXQuN5wkTX0Xu72KQ1l8S42rlmexS2hSA==}
+    engines: {node: 20 || >=22}
+    hasBin: true
+
+  rimraf@6.1.4:
+    resolution: {integrity: sha512-Fk3reQDVPZUMbEm7Zwxz03BWQMW3V5buSk9aU8OckTrO8A1nQtbqvYsAantGNermwsIsXcuOBqcoJ3HuMELctw==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -3847,6 +3876,10 @@ packages:
 
   uuid@11.1.1:
     resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
+    hasBin: true
+
+  uuid@14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
     hasBin: true
 
   uuid@8.0.0:
@@ -4511,9 +4544,9 @@ snapshots:
     dependencies:
       '@chainsafe/is-ip': 2.1.0
 
-  '@chriscdn/promise-semaphore@2.0.12': {}
-
   '@chriscdn/promise-semaphore@3.1.3': {}
+
+  '@chriscdn/promise-semaphore@4.0.1': {}
 
   '@colors/colors@1.5.0':
     optional: true
@@ -4650,20 +4683,6 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@constl/utils-ipa@1.0.5':
-    dependencies:
-      '@chriscdn/promise-semaphore': 2.0.12
-      browser-fs-access: 0.35.0
-      deep-equal: 2.2.3
-      events: 3.3.0
-      genversion: 3.2.0
-      geojson-validation: 1.0.2
-      jszip: 3.10.2
-      multiformats: 13.3.2
-      rimraf: 6.1.3
-      uint8arrays: 5.1.1
-      wherearewe: 2.0.1
-
   '@constl/utils-ipa@2.0.10':
     dependencies:
       browser-fs-access: 0.37.0
@@ -4679,6 +4698,22 @@ snapshots:
       rimraf: 6.1.3
       tiny-typed-emitter: 2.1.0
       uint8arrays: 5.1.1
+      wherearewe: 2.0.1
+
+  '@constl/utils-ipa@3.2.0':
+    dependencies:
+      browser-fs-access: 0.38.0
+      events: 3.3.0
+      fast-deep-equal: 3.1.3
+      genversion: 3.2.0
+      geojson-validation: 1.0.2
+      jszip: 3.10.2
+      multiformats: 14.0.5
+      p-queue: 8.1.1
+      p-retry: 8.0.1
+      rimraf: 6.1.4
+      tiny-typed-emitter: 2.1.0
+      uint8arrays: 6.1.1
       wherearewe: 2.0.1
 
   '@dnsquery/dns-packet@6.1.1':
@@ -5195,6 +5230,8 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
+  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+
   '@isaacs/ttlcache@1.4.1': {}
 
   '@jest/schemas@29.6.3':
@@ -5234,53 +5271,36 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@lassi-js/kili@0.3.16(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))':
-    dependencies:
-      '@constl/ipa': 1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)
-      '@constl/utils-ipa': 1.0.5
-      '@orbitdb/core': 2.5.0
-      deepcopy: 2.1.0
-
   '@lassi-js/kili@0.4.5':
     dependencies:
       '@constl/utils-ipa': 2.0.10
       '@orbitdb/core': 2.5.0
       deepcopy: 2.1.0
 
-  '@lassi-js/kilimukku-vue@2.0.0(patch_hash=2c2a3228a21b3ace98137bb1f6305c99e42758df03c4784f85204563dc131c25)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)(vue@3.5.46(typescript@5.9.3))':
+  '@lassi-js/kili@1.0.1':
     dependencies:
-      '@chriscdn/promise-semaphore': 2.0.12
-      '@lassi-js/kili': 0.4.5
-      '@lassi-js/kilimukku': 1.1.9(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)
+      '@constl/utils-ipa': 3.2.0
+      '@orbitdb/core': 4.0.0
+
+  '@lassi-js/kilimukku-vue@3.0.0(patch_hash=2c2a3228a21b3ace98137bb1f6305c99e42758df03c4784f85204563dc131c25)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(vue@3.5.46(typescript@5.9.3))':
+    dependencies:
+      '@chriscdn/promise-semaphore': 4.0.1
+      '@lassi-js/kili': 1.0.1
+      '@lassi-js/kilimukku': 2.0.0
       '@types/lodash-es': 4.17.12
-      ennikkai: 2.3.7(@lassi-js/kili@0.4.5)
+      ennikkai: 3.0.0(@lassi-js/kili@1.0.1)
       lodash-es: 4.18.1
-      nuchabal: 3.2.7(patch_hash=34d4b4f890a517ae91b430383c94a85f4ca13913525a87d1fd92b88e0aa52870)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))
-      uuid: 11.1.1
+      nuchabal: 4.0.0(patch_hash=34d4b4f890a517ae91b430383c94a85f4ca13913525a87d1fd92b88e0aa52870)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(@lassi-js/kili@1.0.1)
+      uuid: 14.0.3
       vue: 3.5.46(typescript@5.9.3)
     transitivePeerDependencies:
       - '@constl/ipa'
-      - bufferutil
-      - debug
-      - encoding
-      - react-native
-      - supports-color
-      - utf-8-validate
 
-  '@lassi-js/kilimukku@1.1.9(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)':
+  '@lassi-js/kilimukku@2.0.0':
     dependencies:
-      '@constl/ipa': 1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)
-      '@constl/utils-ipa': 1.0.5
-      '@lassi-js/kili': 0.4.5
-      uuid: 11.1.1
-      wherearewe: 2.0.1
-    transitivePeerDependencies:
-      - bufferutil
-      - debug
-      - encoding
-      - react-native
-      - supports-color
-      - utf-8-validate
+      '@constl/utils-ipa': 3.2.0
+      '@lassi-js/kili': 1.0.1
+      uuid: 14.0.3
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
@@ -7250,9 +7270,9 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browser-fs-access@0.35.0: {}
-
   browser-fs-access@0.37.0: {}
+
+  browser-fs-access@0.38.0: {}
 
   browser-level@1.0.1:
     dependencies:
@@ -7634,6 +7654,14 @@ snapshots:
     optionalDependencies:
       '@lassi-js/kili': 0.4.5
 
+  ennikkai@3.0.0(@lassi-js/kili@1.0.1):
+    dependencies:
+      deepmerge: 4.3.1
+      events: 3.3.0
+      tiny-typed-emitter: 2.1.0
+    optionalDependencies:
+      '@lassi-js/kili': 1.0.1
+
   entities@7.0.1: {}
 
   env-paths@3.0.0: {}
@@ -7902,6 +7930,12 @@ snapshots:
       minimatch: 10.2.6
       minipass: 7.1.3
       path-scurry: 2.0.2
+
+  glob@14.0.7:
+    dependencies:
+      minimatch: 11.0.10
+      minipass: 7.1.3
+      path-scurry: 3.0.3
 
   gopd@1.2.0: {}
 
@@ -8974,6 +9008,11 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.12
 
+  minimatch@11.0.10:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.0.12
+
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.21
@@ -9025,8 +9064,6 @@ snapshots:
   multiformats@11.0.2: {}
 
   multiformats@12.1.3: {}
-
-  multiformats@13.3.2: {}
 
   multiformats@13.3.6: {}
 
@@ -9086,10 +9123,11 @@ snapshots:
 
   node-releases@2.0.60: {}
 
-  nuchabal@3.2.7(patch_hash=34d4b4f890a517ae91b430383c94a85f4ca13913525a87d1fd92b88e0aa52870)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)):
+  nuchabal@4.0.0(patch_hash=34d4b4f890a517ae91b430383c94a85f4ca13913525a87d1fd92b88e0aa52870)(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))(@lassi-js/kili@1.0.1):
     dependencies:
       '@constl/ipa': 1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)
-      '@lassi-js/kili': 0.3.16(@constl/ipa@1.6.24(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.0(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))
+      '@lassi-js/kili': 1.0.1
+      '@types/node': 26.6.11
       deepmerge: 4.3.1
       events: 3.3.0
 
@@ -9205,6 +9243,11 @@ snapshots:
       minipass: 7.1.3
 
   path-scurry@2.0.2:
+    dependencies:
+      lru-cache: 11.5.3
+      minipass: 7.1.3
+
+  path-scurry@3.0.3:
     dependencies:
       lru-cache: 11.5.3
       minipass: 7.1.3
@@ -9471,6 +9514,11 @@ snapshots:
   rimraf@6.1.3:
     dependencies:
       glob: 13.0.6
+      package-json-from-dist: 1.0.1
+
+  rimraf@6.1.4:
+    dependencies:
+      glob: 14.0.7
       package-json-from-dist: 1.0.1
 
   roboto-fontface@0.10.0: {}
@@ -9841,7 +9889,7 @@ snapshots:
 
   uint8arrays@5.1.1:
     dependencies:
-      multiformats: 13.3.6
+      multiformats: 13.4.2
 
   uint8arrays@6.1.1:
     dependencies:
@@ -9954,6 +10002,8 @@ snapshots:
   utils-merge@1.0.1: {}
 
   uuid@11.1.1: {}
+
+  uuid@14.0.3: {}
 
   uuid@8.0.0: {}
 
