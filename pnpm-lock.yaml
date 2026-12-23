@@ -54,7 +54,7 @@ importers:
         version: 7.8.0
       '@vitejs/plugin-vue':
         specifier: ^6.0.10
-        version: 6.1.2(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
+        version: 6.1.2(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -66,16 +66,16 @@ importers:
         version: 5.9.3
       unplugin-fonts:
         specifier: ^2.1.0
-        version: 2.1.0(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
+        version: 2.1.0(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
       unplugin-vue-components:
         specifier: ^32.1.0
-        version: 32.1.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
+        version: 32.1.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
       vite:
         specifier: ^8.0.0
-        version: 8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
+        version: 8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
       vite-plugin-vuetify:
         specifier: ^2.1.3
-        version: 2.1.3(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8)
+        version: 2.1.3(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8)
       vue-tsc:
         specifier: ^3.3.13
         version: 3.4.3(typescript@5.9.3)
@@ -1477,9 +1477,6 @@ packages:
     resolution: {integrity: sha512-cJmb8xEnVLT+R6fBS5sn/EFJiX7tUnDaPtOPZ1vFbOJtd0fnZn/Ky2XGgsvvoeliWeH7mL3TWSX5zXXGSQV6gQ==}
     engines: {node: '>= 10.0.0'}
     deprecated: The AWS SDK for JavaScript (v2) has reached end-of-support, and no longer receives updates. Please migrate your code to use AWS SDK for JavaScript (v3). More info https://a.co/cUPnyil
-
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   axios@1.23.0:
     resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
@@ -3855,8 +3852,8 @@ packages:
       vue: ^3.0.0
       vuetify: '>=3'
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -4560,7 +4557,7 @@ snapshots:
       ajv: 8.20.0
       any-signal: 4.2.0
       approx-string-match: 2.0.1
-      axios: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+      axios: 1.23.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       blockstore-fs: 2.0.5
       blockstore-idb: 2.0.4
       browser-fs-access: 0.37.0
@@ -6864,10 +6861,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
       vue: 3.5.48(typescript@5.9.3)
 
   '@vitest/pretty-format@2.1.9':
@@ -7020,7 +7017,7 @@ snapshots:
     dependencies:
       '@peculiar/x509': 1.14.3
       asn1js: 3.1.0
-      axios: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+      axios: 1.23.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       debug: 4.4.3(supports-color@10.2.2)
       node-forge: 1.4.1
     transitivePeerDependencies:
@@ -7107,15 +7104,6 @@ snapshots:
       util: 0.12.5
       uuid: 8.0.0
       xml2js: 0.6.2
-
-  axios@1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
-    dependencies:
-      follow-redirects: 1.16.2(debug@4.4.3(supports-color@10.2.2))
-      form-data: 4.0.6
-      https-proxy-agent: 5.0.1(supports-color@10.2.2)
-    transitivePeerDependencies:
-      - debug
-      - supports-color
 
   axios@1.23.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
@@ -7755,12 +7743,12 @@ snapshots:
     optionalDependencies:
       debug: 4.4.3(supports-color@10.2.2)
 
-  fontaine@1.0.3(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
+  fontaine@1.0.3(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@capsizecss/unpack': 4.0.1
       css-tree: 3.2.1
       magic-string: 1.4.5
-      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
+      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
     optionalDependencies:
       postcss: 8.5.35
     transitivePeerDependencies:
@@ -9837,15 +9825,15 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unplugin-fonts@2.1.0(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
+  unplugin-fonts@2.1.0(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       css-tree: 3.2.1
-      fontaine: 1.0.3(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
+      fontaine: 1.0.3(postcss@8.5.35)(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
       magic-string: 1.4.5
       pathe: 2.0.3
       tinyglobby: 0.2.17
-      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
-      vite: 8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
+      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
+      vite: 8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -9863,7 +9851,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin-vue-components@32.1.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3)):
+  unplugin-vue-components@32.1.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       chokidar: 5.0.0
       local-pkg: 1.2.1
@@ -9872,7 +9860,7 @@ snapshots:
       obug: 2.2.1
       picomatch: 4.0.7
       tinyglobby: 0.2.17
-      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
+      unplugin: 3.5.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))
       unplugin-utils: 0.3.2
       vue: 3.5.48(typescript@5.9.3)
     transitivePeerDependencies:
@@ -9887,14 +9875,14 @@ snapshots:
       - vite
       - webpack
 
-  unplugin@3.5.0(rolldown@1.5.1)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
+  unplugin@3.5.0(rolldown@1.5.1)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
       rolldown: 1.5.1
-      vite: 8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
 
   upath@2.0.1: {}
 
@@ -9935,18 +9923,18 @@ snapshots:
     dependencies:
       average: 0.0.1
 
-  vite-plugin-vuetify@2.1.3(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8):
+  vite-plugin-vuetify@2.1.3(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8):
     dependencies:
       '@vuetify/loader-shared': 2.1.2(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8)
       debug: 4.4.3(supports-color@10.2.2)
       upath: 2.0.1
-      vite: 8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
+      vite: 8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1)
       vue: 3.5.48(typescript@5.9.3)
       vuetify: 3.13.8(typescript@5.9.3)(vite-plugin-vuetify@2.1.3)(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1):
+  vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -10002,7 +9990,7 @@ snapshots:
       vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       typescript: 5.9.3
-      vite-plugin-vuetify: 2.1.3(supports-color@10.2.2)(vite@8.4.4(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8)
+      vite-plugin-vuetify: 2.1.3(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(sass@2.1.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))(vuetify@3.13.8)
 
   weald@1.1.3:
     dependencies:
